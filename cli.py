@@ -12,7 +12,7 @@ import sys
 import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from lora import LoRALinear, train_full, param_count_lora  # noqa: E402
+from lora import LoRALinear, param_count_lora, train_full  # noqa: E402
 
 
 def main():

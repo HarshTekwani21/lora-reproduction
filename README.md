@@ -1,5 +1,7 @@
 # LoRA Reproduction (original code)
 
+[![CI](https://github.com/HarshTekwani21/lora-reproduction/actions/workflows/ci.yml/badge.svg)](https://github.com/HarshTekwani21/lora-reproduction/actions/workflows/ci.yml) [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 ## Paper
 - **Title:** LoRA: Low-Rank Adaptation of Large Language Models
 - **Authors:** Edward J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, Weizhu Chen
@@ -22,6 +24,16 @@
   construction (`W* = W0 + U·V`), `X ~ N(0,1)` (256×20), noise σ=0.01.
   No GPU, no transformer, no real pretraining — the point is the
   parameter-vs-loss trade-off of the low-rank update itself.
+
+## Install
+
+Python 3.10+ and NumPy. Clone the repo and install:
+
+```bash
+pip install -r requirements.txt
+```
+
+The `tests/` suite is runnable with pytest: `python -m pytest -q`.
 
 ## Run
 ```bash
