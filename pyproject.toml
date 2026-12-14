@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lora-reproduction"
+version = "0.1.0"
+description = "LoRA paper reproduction: low-rank adapters on synthetic regression (NumPy)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+
+[project.scripts]
+lora-reproduction = "lora_reproduction.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["lora_reproduction*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
